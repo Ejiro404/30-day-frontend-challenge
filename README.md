@@ -24,13 +24,13 @@ The goal is to improve my understanding of HTML, CSS, JavaScript, and essential 
 ```text
 30-day-frontend-challenge/
 │
-├── day-01/
-├── day-02/
-├── day-03/
-├── day-04/
-├── day-05/
-├── day-06/
-├── day-07/
+├── Day-01/
+├── Day-02/
+├── Day-03/
+├── Day-04/
+├── Day-05/
+├── Day-06/
+├── Day-07/
 │
 ├── index.html
 └── README.md
