@@ -31,7 +31,10 @@ The goal is to improve my understanding of HTML, CSS, JavaScript, and essential 
 ├── Day-05/
 ├── Day-06/
 ├── Day-07/
-│
+├── Personal CV Website
+├── Day-10/
+├── Day-11/
+├── Day-12/                                                                                                     
 ├── index.html
 └── README.md
 ```
@@ -61,9 +64,12 @@ View the deployed project here:
 - [x] Day 5
 - [x] Day 6
 - [x] Day 7
-- [ ] Day 8
-- [ ] Day 9
-- [ ] Day 10
+- [x] Day 8
+- [x] Day 9
+- [x] Day 10
+- [x] Day 11
+- [x] Day 12
+- [ ] Day 13
 
 *Progress will be updated as I complete each challenge.*
 
