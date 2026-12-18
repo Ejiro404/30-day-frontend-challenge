@@ -1,0 +1,23 @@
+.heading {
+    color: green;
+}
+
+.heading {
+    color: purple;
+}
+
+body {
+    color: darkblue;
+    font-family: Arial, sans-serif;
+    border: 2px solid black;
+}
+
+/*
+SPECIFICITY SCORES
+
+h1 = 0,0,0,1
+.heading = 0,0,1,0
+#title = 0,1,0,0
+.box h1 = 0,0,1,1
+.box .heading = 0,0,2,0
+*/
