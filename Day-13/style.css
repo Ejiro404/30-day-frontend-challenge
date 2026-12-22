@@ -29,3 +29,10 @@ section {
     padding: 24px;
     margin: 20px 0;
 }
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #17365D;
+}

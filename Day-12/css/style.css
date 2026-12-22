@@ -115,3 +115,10 @@ h2 {
 nav a:hover {
     color: #D4A373;
 }
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #17365D;
+}
