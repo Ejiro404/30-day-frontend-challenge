@@ -51,3 +51,24 @@ nav {
     border-radius: 6px;
     z-index: 101;
 }
+
+.projects {
+    margin: 40px 0;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery .featured {
+    grid-column: span 2;
+}

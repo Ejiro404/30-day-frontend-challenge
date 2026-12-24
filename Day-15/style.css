@@ -2,6 +2,45 @@ body {
     font-family: Arial, sans-serif;
 }
 
+.flex-container {
+    background-color: #eeeeee;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: center;
+    height: 400px;
+    flex-direction: column;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    color: white;
+    flex: 0 0 100px;
+}
+
+.box-one {
+    background-color: red;
+}
+
+.box-two {
+    background-color: blue;
+}
+.box-three {
+    background-color: green;
+}
+
+.box-four {
+    background-color: orange;
+}
+
+.box-row {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
 
 .navbar {
     display: flex;

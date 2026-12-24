@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gallery .featured {
+    grid-column: span 2;
+}
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+        "header header"
+        "main sidebar"
+        "footer footer";
+    gap: 16px;
+}
+
+.page-layout header {
+    grid-area: header;
+}
+
+.page-layout main {
+    grid-area: main;
+}
+
+.page-layout aside {
+    grid-area: sidebar;
+}
+
+.page-layout footer {
+    grid-area: footer;
+}
+
+.page-layout header,
+.page-layout main,
+.page-layout aside,
+.page-layout footer {
+    background-color: #e5eaf1;
+    padding: 20px;
+    border: 1px solid #17365D;
+}
