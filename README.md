@@ -40,6 +40,9 @@ The goal is to improve my understanding of HTML, CSS, JavaScript, and essential 
 ├── Day-15/
 ├── Day-16/
 ├── Day-17/   
+├── Day-18/ 
+├── Day-19/
+├── Day-20/ 
 ├── index.html
 └── README.md
 ```
@@ -79,9 +82,9 @@ View the deployed project here:
 - [x] Day 15
 - [x] Day 16
 - [x] Day 17
-- [ ] Day 18
-- [ ] Day 19
-- [ ] Day 20
+- [x] Day 18
+- [x] Day 19
+- [x] Day 20
 
 *Progress will be updated as I complete each challenge.*
 
